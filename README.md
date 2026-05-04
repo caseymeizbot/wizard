@@ -8,6 +8,12 @@ Start the wizard:
 codex --yolo "$(cat WIZARD.md)"
 ```
 
+Or run it directly without cloning:
+
+```bash
+codex --yolo "$(curl -fsSL https://raw.githubusercontent.com/caseymeizbot/wizard/main/WIZARD.md)"
+```
+
 The wizard asks:
 
 1. Where can I find context on this project?
